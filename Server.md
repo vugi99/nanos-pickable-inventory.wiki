@@ -10,7 +10,7 @@
             {slot = nb, weapon = pickable}, ...
             },
         }
-
+```
 ## Global Variables
 ### CharactersInventories - table
 
