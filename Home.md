@@ -1,1 +1,1 @@
-Welcome to the nanos-pickable-inventory wiki!
+# [Server](https://github.com/vugi99/nanos-pickable-inventory/wiki/server)
